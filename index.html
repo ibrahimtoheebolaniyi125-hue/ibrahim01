@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link  href="https://fonts.googleapis.com/css2?family=poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins',sans-serif;
+        }
+        body{
+            background: linear-gradient(135deg,#0a3d62,#3c6382,#82ccdd);
+            color: #333;
+            opacity: 0;
+            margin: 0;
+        }
+        body.loaded{
+            opacity: 1;
+        }
+        header{
+            background: #0a3d62;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo{
+            font-size: 22px;
+            font-weight: 700;
+        }
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav ul li a:hover{
+            color: #feca57;
+        }
+        .menu-toggle{
+            display: none;
+            font-size: 26px;
+            cursor: pointer;
+        }
+        /*Hero section */
+        .hero{
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        .hero h1{
+            font-size: 48px;
+        }
+        .hero p{
+            margin-top: 15px;
+            font-size: 18px;
+        }
+        .btn{
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #feca57;
+            color: #000;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn:hover{
+            background: white;
+        }
+        /* Sections */
+        section{
+            padding: 100px 40px;
+            text-align: center;
+        }
+        .section-title{
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #0a3d62;
+        }
+        .card{
+            background: white;
+            padding: 30px;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+        .card:hover{
+            transform: translateY(-10px);
+        }
+        footer{
+            background: #0a3d62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        /* Responsive */
+        @media(max-width:768px){
+            nav ul{
+                position: absolute;
+                top: 70px;
+                right: -100%;
+                flex-direction: column;
+                background: #0a3d62;
+                width: 200px;
+                padding: 20px;
+                transition: 0.3s;
+            }
+            nav ul.active{
+                right: 0;
+            }
+            .menu-toggle{
+                display: block;
+            }
+        }
+        body{
+            animation: fadein 0.8s ease forwards;
+        }
+        @keyframes fadein{
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 0.8;
+            }
+        }
+
+
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Bright Future Academy</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776</div>
+    </header>
+    <section class="hero" id="home">
+        <div>
+            <h1>Welcome to Bright Future Academy</h1>
+            <p>Empowering students for Academic Excellence </p>
+            <a href="#programs" class="btn">Explore Programs</a>
+        </div>
+    </section>
+    <section id="about">
+        <h2 class="section-title">Abouts us</h2>
+        <p>We are committed to providing quality education, discipline, and leadership skills for future success.</p>
+    </section>
+    <section id="programs">
+        <h2 class="section-title">Our Programs</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Science</h3>
+                <p>Modern laboratories and experience teachers.</p>
+            </div>
+            <div class="card">
+                <h3>Arts</h3>
+                <p>Creative and innovative learning environment.</p>
+            </div>
+            <div class="card">
+                <h3>Commercial</h3>
+                <p>Business and financial knowledge for the future.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p>Email:info@brightfutureacademy.com</p>
+        <p>phone:+234 070 470 8529</p>
+    </section>
+    <footer>
+        <p>2026 Bright Future Academy | All Rights Reserved</p>
+    </footer>
+    <script>
+        //mobile menu toggle
+        const menuToggle=document.getElementById("menu-toggle");
+    </script>
+    
+    
+</body>
+</html>
